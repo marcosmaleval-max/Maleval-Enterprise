@@ -209,3 +209,18 @@
   from = "/pt"
   to = "/"
   status = 301
+
+# ------------------------------------------------------------
+# CONTATO (04/12/2026): quem digita /contato ou /contact cai no
+# formulario da home, em vez de 404. Nenhuma pagina interna aponta
+# para esses caminhos; e rede de seguranca, nao pagina nova.
+# ------------------------------------------------------------
+[[redirects]]
+  from = "/contato"
+  to = "/#contato"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/index-en.html#contact"
+  status = 301
